@@ -31,6 +31,11 @@ Colision detection, like colliding with test subjects, losing lives, hit boxes.
 
 And will respawn after a life has been taken, or resets the game, once all lives are gone.
 
+AI acknowledgements,
+
+chat gpt was used to assist, in knowledge, and guidance, for the coursework as whole
+
+
 Testing
 
 Testing and supporting evidence are documented in the GitHub Issues section:
